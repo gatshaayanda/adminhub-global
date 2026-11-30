@@ -1426,23 +1426,23 @@ hr {
 .home-intake-demo-brief i{display:block;width:24px;height:24px;border:1px solid rgba(15,23,42,.22);border-radius:7px}
 .home-intake-demo-brief small{font-size:13px;line-height:1.5;color:#36536f}
 
-/* Founder profile: preserve high-contrast text inside its black panels.
-   The general light-profile rules above must not recolor dark-panel content. */
-.ayanda-profile .bg-black,
-.ayanda-profile .bg-black p,
-.ayanda-profile .bg-black li,
-.ayanda-profile .bg-black h1,
-.ayanda-profile .bg-black h2,
-.ayanda-profile .bg-black h3,
-.ayanda-profile .bg-black .text-white {
+/* Founder profile: white text only in the black hero copy and closing panel.
+   The nested Professional Focus card is intentionally excluded and stays black-on-white. */
+.ayanda-profile > div > section.bg-black:first-of-type > .relative > div:first-child,
+.ayanda-profile > div > section.bg-black:first-of-type > .relative > div:first-child p,
+.ayanda-profile > div > section.bg-black:first-of-type > .relative > div:first-child h1,
+.ayanda-profile > div > section.bg-black:first-of-type > .relative.mt-8,
+.ayanda-profile > div > section.bg-black:first-of-type > .relative.mt-8 a,
+.ayanda-profile > div > section.bg-black:last-of-type > p,
+.ayanda-profile > div > section.bg-black:last-of-type > h2,
+.ayanda-profile > div > section.bg-black:last-of-type > a:not(.bg-white) {
   color: #ffffff !important;
 }
 
-.ayanda-profile .bg-black a:not(.bg-white) {
-  color: #ffffff !important;
+.ayanda-profile > div > section.bg-black:first-of-type > .relative > div:first-child a.bg-white {
+  color: #111318 !important;
 }
 
-.ayanda-profile .bg-black a.bg-white,
-.ayanda-profile .bg-black a.bg-white span {
+.ayanda-profile > div > section.bg-black:last-of-type > a.bg-white {
   color: #111318 !important;
 }

@@ -1425,3 +1425,24 @@ hr {
 .home-intake-demo-brief>div{display:flex;gap:7px;flex-wrap:wrap}
 .home-intake-demo-brief i{display:block;width:24px;height:24px;border:1px solid rgba(15,23,42,.22);border-radius:7px}
 .home-intake-demo-brief small{font-size:13px;line-height:1.5;color:#36536f}
+
+/* Founder profile: preserve high-contrast text inside its black panels.
+   The general light-profile rules above must not recolor dark-panel content. */
+.ayanda-profile .bg-black,
+.ayanda-profile .bg-black p,
+.ayanda-profile .bg-black li,
+.ayanda-profile .bg-black h1,
+.ayanda-profile .bg-black h2,
+.ayanda-profile .bg-black h3,
+.ayanda-profile .bg-black .text-white {
+  color: #ffffff !important;
+}
+
+.ayanda-profile .bg-black a:not(.bg-white) {
+  color: #ffffff !important;
+}
+
+.ayanda-profile .bg-black a.bg-white,
+.ayanda-profile .bg-black a.bg-white span {
+  color: #111318 !important;
+}

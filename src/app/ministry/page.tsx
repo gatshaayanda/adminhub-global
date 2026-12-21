@@ -63,7 +63,7 @@ const audiences = [
 
 export default function MinistryPage() {
   return (
-    <main className="ministry-page">
+    <div className="ministry-page">
       <style>{styles}</style>
 
       <section className="ministry-hero">
@@ -222,7 +222,7 @@ export default function MinistryPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

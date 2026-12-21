@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Ministry OS | A Government Service & Operations Platform",
@@ -13,11 +12,6 @@ export const metadata: Metadata = {
     url: "https://www.adminhub-global.com/ministry",
   },
 };
-
-const WHATSAPP_NUMBER = "26772971852";
-const message =
-  "Hello Admin Hub Global. I would like to arrange a presentation of the Ministry OS demonstration.";
-const presentationLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
 const audiences = [
   {
@@ -80,15 +74,6 @@ export default function MinistryPage() {
             services, the staff who deliver them and the administrators who
             oversee them.
           </p>
-
-          <div className="ministry-hero-actions">
-            <a className="ministry-button ministry-button-dark" href="#the-system">
-              Explore the system <span aria-hidden="true">↓</span>
-            </a>
-            <a className="ministry-text-link" href={presentationLink} target="_blank" rel="noopener noreferrer">
-              Arrange a presentation <span aria-hidden="true">↗</span>
-            </a>
-          </div>
 
           <div className="ministry-hero-note">
             <span>MINISTRY OF LABOUR &amp; HOME AFFAIRS</span>
@@ -201,27 +186,6 @@ export default function MinistryPage() {
         </div>
       </section>
 
-      <section className="ministry-closing">
-        <div className="ministry-wrap">
-          <p className="ministry-section-label">ADMIN HUB GLOBAL · BOTSWANA</p>
-          <h2>Let’s put the system<br /><em>in the room.</em></h2>
-          <p>
-            An opportunity to demonstrate the working software, discuss the
-            Ministry’s priorities and explore where a carefully scoped pilot
-            could add value.
-          </p>
-          <div className="ministry-hero-actions">
-            <a className="ministry-button ministry-button-light" href={presentationLink} target="_blank" rel="noopener noreferrer">
-              Arrange a presentation <span aria-hidden="true">↗</span>
-            </a>
-            <Link className="ministry-back-link" href="/">Back to Admin Hub <span aria-hidden="true">↗</span></Link>
-          </div>
-          <div className="ministry-closing-footer">
-            <span>MINISTRY OS</span>
-            <span>DESIGNED &amp; DEVELOPED BY ADMIN HUB GLOBAL</span>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
@@ -247,8 +211,7 @@ const styles = `
 .ministry-button-light{background:#fff;color:var(--m-ink)!important}
 .ministry-button-light:hover{background:#e9edf7;color:var(--m-ink)!important}
 .ministry-text-link,.ministry-back-link{color:var(--m-ink)!important;font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:5px}
-.ministry-hero-note,.ministry-closing-footer{display:flex;justify-content:space-between;gap:18px;margin-top:clamp(74px,10vw,122px);padding-top:17px;border-top:1px solid var(--m-line);color:var(--m-muted);font:800 9px/1.4 var(--font-mono),monospace;letter-spacing:.1em}
-.ministry-intro,.ministry-system,.ministry-principles,.ministry-demo{border-bottom:1px solid var(--m-line)}
+.ministry-hero-note,.ministry-intro,.ministry-system,.ministry-principles,.ministry-demo{border-bottom:1px solid var(--m-line)}
 .ministry-intro-grid,.ministry-principles-grid,.ministry-demo-grid{display:grid;grid-template-columns:.62fr 1.38fr;gap:8vw;padding-top:clamp(76px,10vw,130px);padding-bottom:clamp(76px,10vw,130px)}
 .ministry-section-label{display:flex;flex-direction:column;gap:10px;color:var(--m-muted)!important;font:800 10px/1.4 var(--font-mono),monospace;letter-spacing:.11em;text-transform:uppercase}
 .ministry-section-label span{color:#9a9fa6;font-size:9px}
@@ -281,16 +244,9 @@ const styles = `
 .ministry-demo-caveat{margin-top:30px;padding:22px 24px;border-left:3px solid var(--m-blue);background:#f1f3f6}
 .ministry-demo-caveat strong{color:var(--m-ink);font-size:13px}
 .ministry-demo-caveat p{margin-top:8px;color:#454a52!important;font-size:13px;line-height:1.7}
-.ministry-closing{background:#202b3c;color:#fff}
-.ministry-closing .ministry-wrap{padding-top:clamp(82px,11vw,142px);padding-bottom:32px}
-.ministry-closing .ministry-section-label{color:#c2cbd8!important}
-.ministry-closing h2{margin-top:28px;color:#fff;font:700 clamp(58px,9vw,108px)/.88 var(--font-display),Arial,sans-serif;letter-spacing:-.075em}
-.ministry-closing h2 em{color:#91adff}
-.ministry-closing .ministry-wrap>p:not(.ministry-section-label){max-width:650px;margin-top:24px;color:#e1e6ee;font-size:16px;line-height:1.7}
-.ministry-closing .ministry-hero-actions{margin-top:32px}
 .ministry-closing-footer{margin-top:clamp(74px,10vw,120px);border-color:#526071;color:#c2cbd8}
 .ministry-page a:focus-visible{outline:3px solid #2458e8;outline-offset:4px}
-@media(max-width:760px){.ministry-intro-grid,.ministry-principles-grid,.ministry-demo-grid,.ministry-section-heading{grid-template-columns:1fr;gap:28px}.ministry-section-heading>.ministry-section-label,.ministry-section-heading h2,.ministry-section-heading>p:last-child{grid-column:1}.ministry-audience{grid-template-columns:34px 1fr;gap:14px 18px}.ministry-audience ul{grid-column:2}.ministry-hero-note,.ministry-closing-footer{flex-direction:column;gap:8px}.ministry-hero h1{font-size:clamp(76px,20vw,132px)}}
-@media(max-width:420px){.ministry-overline{font-size:8px;letter-spacing:.08em}.ministry-mark{width:30px;height:30px}.ministry-lead{font-size:20px}.ministry-audience{padding:25px 0}.ministry-button{width:100%}.ministry-hero-actions{align-items:stretch;flex-direction:column;gap:18px}.ministry-text-link{align-self:flex-start}}
+@media(max-width:760px){.ministry-intro-grid,.ministry-principles-grid,.ministry-demo-grid,.ministry-section-heading{grid-template-columns:1fr;gap:28px}.ministry-section-heading>.ministry-section-label,.ministry-section-heading h2,.ministry-section-heading>p:last-child{grid-column:1}.ministry-audience{grid-template-columns:34px 1fr;gap:14px 18px}.ministry-audience ul{grid-column:2}.ministry-hero-note{flex-direction:column;gap:8px}.ministry-hero h1{font-size:clamp(76px,20vw,132px)}}
+@media(max-width:420px){.ministry-overline{font-size:8px;letter-spacing:.08em}.ministry-mark{width:30px;height:30px}.ministry-lead{font-size:20px}.ministry-audience{padding:25px 0}}
 @media(prefers-reduced-motion:reduce){.ministry-page *{scroll-behavior:auto!important;transition:none!important}}
 `;
